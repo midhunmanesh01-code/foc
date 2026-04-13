@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <style>
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+        .invalid {
+            border: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+
+    Name: <input type="text" id="name"><br>
+    <span id="nameError" class="error"></span><br>
+
+    Email: <input type="text" id="email"><br>
+    <span id="emailError" class="error"></span><br>
+
+    Password: <input type="password" id="password"><br>
+    <span id="passError" class="error"></span><br>
+
+    Confirm Password: <input type="password" id="confirm"><br>
+    <span id="confirmError" class="error"></span><br>
+
+    Phone: <input type="text" id="phone"><br>
+    <span id="phoneError" class="error"></span><br>
+
+    Age: <input type="number" id="age"><br>
+    <span id="ageError" class="error"></span><br>
+
+    Gender:
+    <input type="radio" name="gender" value="male">Male
+    <input type="radio" name="gender" value="female">Female<br>
+    <span id="genderError" class="error"></span><br>
+
+    Hobbies:
+    <input type="checkbox" name="hobby">Reading
+    <input type="checkbox" name="hobby">Sports<br>
+    <span id="hobbyError" class="error"></span><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<p id="success"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
